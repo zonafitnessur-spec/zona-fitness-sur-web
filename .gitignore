@@ -1,0 +1,21 @@
+# Unused legacy media files
+assets/media/club-main.jpg
+assets/media/hero-zfs-clean.jpg
+assets/media/slide-benches.jpg
+assets/media/slide-cardio.jpg
+assets/media/slide-dumbbells.jpg
+assets/media/slide-racks.jpg
+assets/media/slide-ring.jpg
+assets/media/tour-01-sala.jpg
+assets/media/tour-02-racks.jpg
+assets/media/tour-03-strength.jpg
+assets/media/tour-04-weights.jpg
+assets/media/tour-05-coffee.jpg
+assets/media/tour-08-cafetin-interior.jpg
+assets/media/tour-08-cafetin.jpg
+assets/media/tour-08-mancuernas.jpg
+assets/media/tour-09-cafetin-barra.jpg
+assets/media/tour-10-cafetin-mesas.jpg
+
+.DS_Store
+Thumbs.db

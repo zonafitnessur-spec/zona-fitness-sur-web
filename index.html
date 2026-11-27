@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zona Fitness Sur — Gimnasio y Boxeo en San Francisco, Maracaibo</title>
+  <meta name="description" content="Entrena fuerza, funcional, cardio y boxeo personalizado en San Francisco, Maracaibo. Equipo completo, espacio cuidado, cafetín Zona Coffee y planes desde $30/mes." />
+  <meta name="theme-color" content="#070707" />
+  <link rel="canonical" href="https://zonafitnesssur.com/" />
+
+  <!-- Open Graph / WhatsApp / Instagram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_VE" />
+  <meta property="og:title" content="Zona Fitness Sur — Entrena en otro nivel" />
+  <meta property="og:description" content="Pesas libres, funcional, cardio, máquinas y boxeo personalizado en San Francisco, Maracaibo. Planes desde $30/mes." />
+  <meta property="og:url" content="https://zonafitnesssur.com/" />
+  <meta property="og:image" content="assets/media/hero-76.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon oficial -->
+  <link rel="icon" type="image/png" href="assets/media/logo-zfs.png" />
+
+  <!-- Tipografías reales de marca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Pannellum 360 Viewer CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.css" />
+  <link rel="stylesheet" href="styles.css?v=95" />
+
+  <!-- Schema.org LocalBusiness / ExerciseGym -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "name": "Zona Fitness Sur",
+    "url": "https://zonafitnesssur.com/",
+    "telephone": "+584246113273",
+    "priceRange": "$30 - $80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Calle 161, Sector 10",
+      "addressLocality": "San Francisco",
+      "addressRegion": "Zulia",
+      "postalCode": "4004",
+      "addressCountry": "VE"
+    },
+    "sameAs": [
+      "https://www.instagram.com/zonafitnesssur/",
+      "https://zonacoffeesur.com/"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "06:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:30",
+        "closes": "16:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Preloader Cinemático con Logo Real -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-top">
+      <span>San Francisco · Maracaibo</span>
+      <span>ZFS Performance Club</span>
+    </div>
+    <div class="preloader-center">
+      <img class="preloader-logo" src="assets/media/logo-zfs-lg.png" alt="Zona Fitness Sur" />
+      <h1 class="preloader-title">ZONA FITNESS SUR</h1>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+    </div>
+    <div class="preloader-bottom">
+      <span>Preparando experiencia</span>
+      <span class="preloader-count" id="preloaderCount">00</span>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-inner">
+      <a href="#inicio" class="brand" aria-label="Zona Fitness Sur Inicio">
+        <img class="brand-logo" src="assets/media/logo-zfs.png" alt="Logo Zona Fitness Sur" />
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+          <li><a href="#boxeo">Boxeo</a></li>
+          <li><a href="#entrenamientos">Entrenamientos</a></li>
+          <li><a href="#gimnasio">El gimnasio</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#faq">Preguntas</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+          <li><a href="https://zonacoffeesur.com/" target="_blank" rel="noopener">Zona Coffee ↗</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="live-status" id="liveStatus" title="Horario local de Venezuela (UTC-4)">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="liveText">Lun–Vie 6am–9pm</span>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal="Visita guiada">
+          Agendar visita
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Drawer Móvil -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-links">
+      <a href="#boxeo" data-drawer-link>Boxeo ZFS</a>
+      <a href="#entrenamientos" data-drawer-link>Entrenamientos</a>
+      <a href="#gimnasio" data-drawer-link>El gimnasio</a>
+      <a href="#planes" data-drawer-link>Planes</a>
+      <a href="#faq" data-drawer-link>Preguntas</a>
+      <a href="#ubicacion" data-drawer-link>Ubicación</a>
+      <a href="https://zonacoffeesur.com/" target="_blank" rel="noopener" data-drawer-link>Zona Coffee ↗</a>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px;">
+      <button type="button" class="btn btn-primary" data-open-modal="Visita guiada" data-drawer-link>
+        Agendar visita / Clase de prueba
+      </button>
+      <a class="btn btn-ghost" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Zona%20Fitness%20Sur" target="_blank" rel="noopener">
+        WhatsApp · +58 424-611-3273
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO EDITORIAL — FOTO 76 PANORÁMICA DESDE LA ESQUINA -->
+    <section class="hero" id="inicio">
+      <div class="hero-media">
+        <img src="assets/media/hero-76.jpg?v=95" alt="Vista panorámica desde la esquina de Zona Fitness Sur (Foto 76)" id="heroImg" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="wrap hero-content">
+        <div class="hero-top-meta hero-stagger">
+          <span class="hero-pill">● Performance &amp; Boxing Club</span>
+          <span class="hero-location">Calle 161, Sector 10 · San Francisco, Maracaibo</span>
+        </div>
+
+        <h1 class="hero-title" aria-label="Zona Fitness Sur">
+          <span class="hero-line-mask"><span class="hero-line-inner">ZONA</span></span>
+          <span class="hero-line-mask">
+            <span class="hero-line-inner">
+              <span class="hero-rotator" id="heroRotator">
+                <span class="hero-rotator-word is-active">FITNESS</span>
+                <span class="hero-rotator-word">BOXEO</span>
+                <span class="hero-rotator-word">CALISTENIA</span>
+              </span>
+            </span>
+          </span>
+          <span class="hero-line-mask"><span class="hero-line-inner">SUR</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <div class="hero-copy-block hero-stagger">
+            <p class="lead">
+              Equipo completo, entrenadores calificados y un espacio cuidado para entrenar fuerza, funcional, cardio y boxeo sin distracciones.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary" data-open-modal="Clase de prueba / Visita">
+                Agendar visita
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+              </button>
+              <a class="btn btn-ghost" href="#planes">
+                Ver planes desde $30
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-metrics hero-stagger">
+            <div class="hero-metric">
+              <div class="hero-metric-val"><span>$</span>30<span style="font-size:0.55em;color:var(--text-secondary)">/mes</span></div>
+              <div class="hero-metric-lbl">Planes para cada etapa</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">6<span>AM</span>–9<span>PM</span></div>
+              <div class="hero-metric-lbl">Lun–Vie · Sáb 8:30–4pm</div>
+            </div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">ZONA <span>COFFEE</span></div>
+              <div class="hero-metric-lbl">Cafetín dentro del club</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE EDITORIAL -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">PESAS LIBRES <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">BOXEO PERSONALIZADO <span class="marquee-sep"></span></span>
+        <span class="marquee-item">FUNCIONAL <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">CARDIO ZONE <span class="marquee-sep"></span></span>
+        <span class="marquee-item">FUERZA Y MÁQUINAS <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">ZONA COFFEE <span class="marquee-sep"></span></span>
+        <span class="marquee-item">SAN FRANCISCO · ZULIA <span class="marquee-sep"></span></span>
+        <!-- Duplicado para loop infinito continuo -->
+        <span class="marquee-item">PESAS LIBRES <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">BOXEO PERSONALIZADO <span class="marquee-sep"></span></span>
+        <span class="marquee-item">FUNCIONAL <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">CARDIO ZONE <span class="marquee-sep"></span></span>
+        <span class="marquee-item">FUERZA Y MÁQUINAS <span class="marquee-sep"></span></span>
+        <span class="marquee-item outline">ZONA COFFEE <span class="marquee-sep"></span></span>
+        <span class="marquee-item">SAN FRANCISCO · ZULIA <span class="marquee-sep"></span></span>
+      </div>
+    </div>
+
+    <!-- 2. BOXEO ZFS — VIDEO REAL EN RING + SHOWCASE 3 PIEZAS REALES -->
+    <section class="boxeo-section" id="boxeo">
+      <div class="wrap">
+        <div class="boxeo-stage reveal-up">
+          <div class="boxeo-bg">
+            <video id="boxeoImg" autoplay muted loop playsinline preload="metadata" poster="assets/media/boxeo-hero-poster.jpg?v=95" aria-label="Entrenamiento real en el ring de Boxeo ZFS">
+              <source src="assets/media/boxeo-hero.mp4?v=95" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="boxeo-content">
+            <span class="eyebrow">Disciplina insignia · Ring oficial ZFS</span>
+            <h2 class="boxeo-title">BOXEO <span>ZFS</span></h2>
+            <p class="lead">
+              Sesiones personalizadas 1 a 1 en nuestro ring oficial: técnica real, manopleo, potencia, coordinación y descarga total. Disponible con o sin membresía activa.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20clases%20de%20boxeo" target="_blank" rel="noopener">
+                Quiero entrenar boxeo
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+              </a>
+              <button type="button" class="btn btn-ghost" data-open-modal="Boxeo personalizado">
+                Agendar sesión
+              </button>
+            </div>
+          </div>
+
+          <div class="boxeo-card-panel">
+            <div class="boxeo-glass">
+              <div class="boxeo-glass-head">
+                <span>Modalidades personalizadas</span>
+                <span style="color:var(--accent);">Coach 1 a 1</span>
+              </div>
+              <div class="boxeo-rates">
+                <div class="boxeo-rate">
+                  <div class="boxeo-rate-price">$5</div>
+                  <div class="boxeo-rate-label">Diario</div>
+                  <div class="boxeo-rate-sub">1 clase</div>
+                </div>
+                <div class="boxeo-rate">
+                  <div class="boxeo-rate-price">$10</div>
+                  <div class="boxeo-rate-label">Semanal</div>
+                  <div class="boxeo-rate-sub">2 clases</div>
+                </div>
+                <div class="boxeo-rate featured">
+                  <div class="boxeo-rate-price">$30</div>
+                  <div class="boxeo-rate-label">Mensual</div>
+                  <div class="boxeo-rate-sub">8 clases</div>
+                </div>
+              </div>
+              <p style="font-size:0.82rem; color:var(--text-secondary); line-height:1.45;">
+                ¿Sin membresía activa? Puedes pagar el pase diario ($3) más el paquete de boxeo que elijas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recorrido Virtual 360° Interactivo (Motor Nativo GPU + Hotspots, Fotos 58-76) -->
+        <div class="tour360-wrap" id="recorrido360">
+          <div class="tour360-bar">
+            <div class="tour360-title-group">
+              <span class="tour360-pill">● 360° Interactivo</span>
+              <h3 class="tour360-heading">Recorre el gimnasio por dentro</h3>
+            </div>
+            <div class="tour360-scenes" role="tablist" aria-label="Zonas del recorrido 360">
+              <button type="button" class="tour-scene-btn is-active" data-scene="0">01 · Entrada</button>
+              <button type="button" class="tour-scene-btn" data-scene="1">02 · Cardio</button>
+              <button type="button" class="tour-scene-btn" data-scene="2">03 · Sala Principal</button>
+              <button type="button" class="tour-scene-btn" data-scene="3">04 · Fuerza &amp; Lockers</button>
+              <button type="button" class="tour-scene-btn" data-scene="4">05 · Área Funcional</button>
+              <button type="button" class="tour-scene-btn" data-scene="5">06 · Pesas Libres</button>
+              <button type="button" class="tour-scene-btn" data-scene="6">07 · Poleas &amp; Pecho</button>
+              <button type="button" class="tour-scene-btn" data-scene="7">08 · Boxeo</button>
+              <button type="button" class="tour-scene-btn" data-scene="8">09 · Entrada Cafetín</button>
+              <button type="button" class="tour-scene-btn" data-scene="9">10 · Barra Zona Coffee</button>
+              <button type="button" class="tour-scene-btn" data-scene="10">11 · Salón Cafetín</button>
+              <button type="button" class="tour-scene-btn" data-scene="11">12 · Salida Cafetín</button>
+              <button type="button" class="tour-scene-btn" data-scene="12">13 · Mesas &amp; Espejo</button>
+            </div>
+          </div>
+
+          <div class="tour360-stage" id="tourStage">
+            <div class="tour360-viewport" id="tourViewport">
+              <div class="tour360-canvas" id="tourCanvas">
+                <img class="tour360-img" id="tourImg" src="assets/media/tour-01-entrada.jpg?v=121" alt="Recorrido interactivo Entrada Zona Fitness Sur" draggable="false" />
+                <div class="tour360-hotspots" id="tourHotspots"></div>
+              </div>
+            </div>
+
+            <div class="tour360-hud-top">
+              <span class="tour360-compass" id="tourCompass">180° · 01 · ENTRADA Y RECEPCIÓN</span>
+              <span class="tour360-AutoBadge" id="tourAutoBadge">● Vista 360° activa</span>
+            </div>
+
+            <div class="tour360-hint">↔ Arrastra con el mouse o dedo para girar · Toca los puntos naranjas para avanzar</div>
+            <div class="tour360-controls">
+              <button type="button" class="tour-ctrl-btn" id="tourLeft" aria-label="Girar a la izquierda">←</button>
+              <button type="button" class="tour-ctrl-btn" id="tourRight" aria-label="Girar a la derecha">→</button>
+              <button type="button" class="tour-ctrl-btn" id="tourZoomIn" aria-label="Acercar">+</button>
+              <button type="button" class="tour-ctrl-btn" id="tourZoomOut" aria-label="Alejar">−</button>
+              <button type="button" class="tour-ctrl-btn" id="tourFullscreen" aria-label="Pantalla completa">⛶</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ENTRENAMIENTOS — VIDEOS REALES EN ACCIÓN POR DISCIPLINA -->
+    <section class="section section--surface" id="entrenamientos">
+      <div class="wrap">
+        <div class="train-header reveal-up">
+          <div>
+            <span class="eyebrow">Áreas de entrenamiento</span>
+            <h2 class="display-h2">Lo que se hace <span class="accent">aquí</span></h2>
+          </div>
+          <p class="lead">
+            Cuatro zonas reales dentro del gimnasio para construir fuerza, resistencia y técnica, con acompañamiento para principiantes y atletas avanzados.
+          </p>
+        </div>
+
+        <div class="train-grid reveal-up">
+          <div class="train-visual-frame" id="trainStage">
+            <video class="train-visual-vid" id="trainVidPrev" muted loop playsinline preload="none" aria-hidden="true"></video>
+            <video class="train-visual-vid" id="trainVidCurr" autoplay muted loop playsinline preload="metadata" poster="assets/media/train-pesas-poster.jpg?v=95" aria-label="Entrenamiento real de Pesas libres en Zona Fitness Sur">
+              <source src="assets/media/train-pesas.mp4?v=95" type="video/mp4" />
+            </video>
+            <div class="train-visual-overlay" id="trainOverlay">
+              <span class="train-visual-badge" id="trainBadge">01 · FUERZA PURA</span>
+              <h3 class="train-visual-title" id="trainTitle">Pesas libres</h3>
+              <p class="train-visual-desc" id="trainDesc">Barras, mancuernas y discos para construir fuerza real.</p>
+              <div class="train-tags" id="trainTags">
+                <span class="train-tag">Barras olímpicas</span>
+                <span class="train-tag">Mancuernas calibradas</span>
+                <span class="train-tag">Racks de potencia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="train-tabs" role="tablist" aria-label="Disciplinas de entrenamiento">
+            <button type="button" class="train-tab is-active" role="tab" aria-selected="true" data-train="0">
+              <span class="train-tab-num">01</span>
+              <div>
+                <div class="train-tab-title">Pesas libres</div>
+                <div class="train-tab-sub">Barras, mancuernas y discos para construir fuerza real.</div>
+              </div>
+              <span class="train-tab-icon" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="train-tab" role="tab" aria-selected="false" data-train="1">
+              <span class="train-tab-num">02</span>
+              <div>
+                <div class="train-tab-title">Funcional</div>
+                <div class="train-tab-sub">Circuitos con tu propio peso, sogas y cajones.</div>
+              </div>
+              <span class="train-tab-icon" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="train-tab" role="tab" aria-selected="false" data-train="2">
+              <span class="train-tab-num">03</span>
+              <div>
+                <div class="train-tab-title">Cardio</div>
+                <div class="train-tab-sub">Bicicletas, cinta y remo para encender el motor.</div>
+              </div>
+              <span class="train-tab-icon" aria-hidden="true">↗</span>
+            </button>
+
+            <button type="button" class="train-tab" role="tab" aria-selected="false" data-train="3">
+              <span class="train-tab-num">04</span>
+              <div>
+                <div class="train-tab-title">Fuerza y máquinas</div>
+                <div class="train-tab-sub">Máquinas guiadas para entrenar seguro y progresivo.</div>
+              </div>
+              <span class="train-tab-icon" aria-hidden="true">↗</span>
+            </button>
+
+            <a class="btn btn-outline" id="trainCta" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Pesas%20libres" target="_blank" rel="noopener" style="margin-top:6px;">
+              Consultar sobre Pesas libres
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M17 7H8M17 7V16"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MANIFIESTO — VIDEO AMBIENTAL REAL + SCRUB AL 100% -->
+    <section class="section manifesto-section" id="manifiesto">
+      <video class="manifesto-video" autoplay muted loop playsinline preload="none" aria-hidden="true">
+        <source src="assets/media/manifesto-bg.mp4" type="video/mp4" />
+      </video>
+      <div class="manifesto-scrim" aria-hidden="true"></div>
+      <div class="manifesto-grid" aria-hidden="true"></div>
+      <div class="wrap manifesto-inner">
+        <span class="eyebrow" style="justify-content:center;">Nuestra filosofía</span>
+        <p class="manifesto-quote" id="manifestoQuote" data-text="Creemos en entrenar duro, tratar bien y no dejar a nadie atrás — del carnet universitario a la membresía dorada.">
+          Creemos en entrenar duro, tratar bien y no dejar a nadie atrás — del carnet universitario a la membresía dorada.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. EL GIMNASIO — BENTO GRID CON FOTOS REALES DE TUS INSTALACIONES -->
+    <section class="section section--surface" id="gimnasio">
+      <div class="wrap">
+        <div class="train-header reveal-up">
+          <div>
+            <span class="eyebrow">El club</span>
+            <h2 class="display-h2">Equipo completo, <span class="accent">espacio cuidado</span></h2>
+          </div>
+          <p class="lead">
+            Máquinas en buen estado y un ambiente limpio para entrenar sin distracciones, abierto para atletas, principiantes y visitantes.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-photo reveal-up" id="clubCarousel">
+            <div class="club-carousel-slides">
+              <div class="club-slide is-active" data-caption="Pesas libres y mancuernas" data-kicker="Fuerza para todos los niveles">
+                <img src="assets/media/gym-76.jpg?v=95" alt="Zona de pesas libres, banco ajustable y mancuernas en Zona Fitness Sur" />
+              </div>
+              <div class="club-slide" data-caption="Máquinas y lockers" data-kicker="Equipamiento en excelente estado">
+                <img src="assets/media/gym-58.jpg?v=95" alt="Máquinas de fuerza y lockers numerados en Zona Fitness Sur" />
+              </div>
+              <div class="club-slide" data-caption="Racks de potencia y funcional" data-kicker="Entrenamiento seguro y progresivo">
+                <img src="assets/media/gym-60.jpg?v=95" alt="Racks de potencia, cajón pliométrico y turf en Zona Fitness Sur" />
+              </div>
+              <div class="club-slide" data-caption="Zona de máquinas y fuerza" data-kicker="Abierto para atletas y visitantes">
+                <img src="assets/media/gym-59.jpg?v=95" alt="Vista general de la sala de máquinas de Zona Fitness Sur" />
+              </div>
+            </div>
+
+            <div class="carousel-top-bar">
+              <span class="carousel-counter" id="carouselCounter">01 / 04</span>
+              <div class="carousel-arrows">
+                <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Foto anterior">←</button>
+                <button type="button" class="carousel-btn" id="carouselNext" aria-label="Siguiente foto">→</button>
+              </div>
+            </div>
+
+            <div class="bento-photo-overlay">
+              <div style="flex:1; min-width:220px;">
+                <div class="bento-kicker" id="carouselKicker">Abierto para atletas y visitantes</div>
+                <h3 class="bento-title" id="carouselCaption">Zona de Máquinas y Fuerza</h3>
+                <div class="carousel-dots" id="carouselDots" aria-label="Seleccionar foto"></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" data-open-modal="Visita guiada al gimnasio">
+                Agenda tu visita ↗
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card bento-hours reveal-up">
+            <div>
+              <div class="bento-kicker">Horarios del club</div>
+              <h3 class="bento-title" style="margin-top:6px;">Entrena a tu ritmo</h3>
+            </div>
+            <div class="hours-list">
+              <div class="hours-row">
+                <span class="hours-day">Lunes a Viernes</span>
+                <span class="hours-time">6:00 a.m. – 9:00 p.m.</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Sábado</span>
+                <span class="hours-time">8:30 a.m. – 4:00 p.m.</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Domingo</span>
+                <span class="hours-time" style="color:var(--text-muted);">Cerrado</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card bento-coffee reveal-up">
+            <div>
+              <div class="bento-kicker">Dentro de las instalaciones</div>
+              <h3 class="bento-title" style="margin-top:6px;">Cafetín Zona Coffee</h3>
+              <p class="bento-desc" style="margin-top:8px;">
+                Café, batidos y bebidas dentro del mismo club para recargar antes o después de tu rutina.
+              </p>
+            </div>
+            <a class="btn btn-ghost btn-sm" href="https://zonacoffeesur.com/" target="_blank" rel="noopener" style="align-self:flex-start;">
+              Explorar Zona Coffee ↗
+            </a>
+          </article>
+
+          <article class="bento-card bento-mini reveal-up">
+            <div class="bento-kicker">Comunidad</div>
+            <h3 class="bento-title">@zonafitnesssur</h3>
+            <p class="bento-desc">Rutinas, novedades y entrenamientos reales diarios en Instagram.</p>
+            <a href="https://www.instagram.com/zonafitnesssur/" target="_blank" rel="noopener" style="font-family:var(--font-mono);font-size:0.74rem;color:var(--accent);margin-top:auto;">Seguir en Instagram ↗</a>
+          </article>
+
+          <article class="bento-card bento-mini reveal-up">
+            <div class="bento-kicker">Flexibilidad real</div>
+            <h3 class="bento-title">Sin permanencia forzada</h3>
+            <p class="bento-desc">Planes mensuales desde $30, vestidores y todos los métodos de pago a tasa BCV.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PLANES Y MEMBRESÍAS -->
+    <section class="section" id="planes">
+      <div class="wrap">
+        <div class="plans-head reveal-up">
+          <div>
+            <span class="eyebrow">Membresías y tarifas</span>
+            <h2 class="display-h2">Un plan para <span class="accent">cada quien</span></h2>
+          </div>
+
+          <div class="plan-filters" role="tablist" aria-label="Filtrar planes">
+            <button type="button" class="filter-btn is-active" data-filter="all">Todos (9)</button>
+            <button type="button" class="filter-btn" data-filter="membresias">Membresías</button>
+            <button type="button" class="filter-btn" data-filter="especiales">Especiales</button>
+            <button type="button" class="filter-btn" data-filter="boxeo">Boxeo</button>
+          </div>
+        </div>
+
+        <div class="plans-grid" id="plansGrid">
+          <!-- Básica -->
+          <article class="plan-card reveal-up" data-category="membresias">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Básica</h3>
+                <span class="plan-badge">Individual</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">40</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Acceso individual a todas las áreas</li>
+                <li>Horario ilimitado (Lun–Sáb)</li>
+                <li>Vestidores incluidos</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20B%C3%A1sica" target="_blank" rel="noopener">Elegir Básica</a>
+          </article>
+
+          <!-- Premium (Destacada) -->
+          <article class="plan-card is-featured reveal-up" data-category="membresias">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Premium</h3>
+                <span class="plan-badge">Más completa</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">80</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Entrenador calificado asignado</li>
+                <li>Acceso total a todas las áreas</li>
+                <li>Horario ilimitado + seguimiento técnico</li>
+              </ul>
+            </div>
+            <a class="btn btn-primary" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Premium" target="_blank" rel="noopener">Empezar con Premium ↗</a>
+          </article>
+
+          <!-- Doble -->
+          <article class="plan-card reveal-up" data-category="membresias">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Doble</h3>
+                <span class="plan-badge">Pareja · 2 personas</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">70</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Para dos personas ($35 c/u)</li>
+                <li>Acceso a todas las áreas</li>
+                <li>Horario ilimitado</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Doble" target="_blank" rel="noopener">Elegir Doble</a>
+          </article>
+
+          <!-- Kid -->
+          <article class="plan-card reveal-up" data-category="especiales">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Kid</h3>
+                <span class="plan-badge">8 – 12 años</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">75</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Plan individual para jóvenes</li>
+                <li>Clases individuales y grupales</li>
+                <li>Entrenadores calificados</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Kid" target="_blank" rel="noopener">Consultar Kid</a>
+          </article>
+
+          <!-- Dorada -->
+          <article class="plan-card reveal-up" data-category="especiales">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Dorada</h3>
+                <span class="plan-badge">60+ años</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">35</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Individual para adultos mayores</li>
+                <li>Acceso a todas las áreas</li>
+                <li>Horario ilimitado</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Dorada" target="_blank" rel="noopener">Consultar Dorada</a>
+          </article>
+
+          <!-- Express -->
+          <article class="plan-card reveal-up" data-category="especiales">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Express</h3>
+                <span class="plan-badge">12 – 3 p.m.</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">35</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Individual con acceso total</li>
+                <li>Horario de 12:00 p.m. a 3:00 p.m.</li>
+                <li>Ideal para mediodía sin filas</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Express" target="_blank" rel="noopener">Consultar Express</a>
+          </article>
+
+          <!-- Universitaria -->
+          <article class="plan-card reveal-up" data-category="especiales">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Universitaria</h3>
+                <span class="plan-badge">Carnet vigente</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">35</span>
+                <span class="plan-unit">/ mes</span>
+              </div>
+              <ul class="plan-list">
+                <li>Individual con carnet vigente</li>
+                <li>Acceso a todas las áreas</li>
+                <li>Horario ilimitado</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Universitaria" target="_blank" rel="noopener">Consultar Universitaria</a>
+          </article>
+
+          <!-- Corporativa -->
+          <article class="plan-card reveal-up" data-category="especiales">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Corporativa</h3>
+                <span class="plan-badge">Mín. 5 afiliados</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price">30</span>
+                <span class="plan-unit">/ afiliado</span>
+              </div>
+              <ul class="plan-list">
+                <li>Tarifa preferencial para equipos</li>
+                <li>Acceso total a instalaciones</li>
+                <li>Horario ilimitado</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20membres%C3%ADa%20Corporativa" target="_blank" rel="noopener">Consultar Corporativa</a>
+          </article>
+
+          <!-- Boxeo (Alineada con selector interactivo) -->
+          <article class="plan-card reveal-up" data-category="boxeo">
+            <div class="plan-top">
+              <div class="plan-head-row">
+                <h3 class="plan-name">Boxeo</h3>
+                <span class="plan-badge">Personalizado</span>
+              </div>
+              <div class="plan-price-row">
+                <span class="plan-currency">$</span>
+                <span class="plan-price" id="boxeoPrice">30</span>
+                <span class="plan-unit" id="boxeoUnit">/ 8 clases</span>
+              </div>
+              <div class="boxeo-tier-switch" role="group" aria-label="Modalidad de Boxeo">
+                <button type="button" class="tier-btn" data-boxeo-tier="diario">Diario $5</button>
+                <button type="button" class="tier-btn" data-boxeo-tier="semanal">Semanal $10</button>
+                <button type="button" class="tier-btn is-active" data-boxeo-tier="mensual">Mensual $30</button>
+              </div>
+              <ul class="plan-list">
+                <li id="boxeoDetail">8 sesiones personalizadas al mes</li>
+                <li>Con o sin membresía activa</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" id="boxeoPlanCta" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Boxeo%20Mensual%20(%2430)" target="_blank" rel="noopener">Consultar Boxeo</a>
+          </article>
+        </div>
+
+        <!-- Pases sueltos + Asesoría -->
+        <div class="day-passes reveal-up">
+          <div class="day-passes-items">
+            <div class="pass-chip">
+              <span class="pass-chip-label">Pase Diario</span>
+              <span class="pass-chip-price">$3</span>
+            </div>
+            <div class="pass-chip">
+              <span class="pass-chip-label">Pase Semanal</span>
+              <span class="pass-chip-price">$12</span>
+            </div>
+            <span style="font-size:0.86rem; color:var(--text-muted);">Precios referenciales a tasa BCV · Punto, Zelle, efectivo $ y pago móvil.</span>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-open-modal="Ayuda para elegir plan">
+            ¿Dudas con tu plan? Te asesoramos ↗
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ BALANCEADO EN 2 COLUMNAS -->
+    <section class="section section--surface" id="faq">
+      <div class="wrap faq-layout">
+        <div class="faq-sticky reveal-up">
+          <div>
+            <span class="eyebrow">Preguntas frecuentes</span>
+            <h2 class="display-h2">Antes de <span class="accent">venir</span></h2>
+            <p class="lead" style="margin-top:16px;">
+              Todo lo que necesitas saber sobre pagos, experiencia previa, vestidores y clases de boxeo.
+            </p>
+          </div>
+
+          <div class="faq-support-card">
+            <div class="bento-kicker">Atención directa</div>
+            <h3 class="bento-title">¿Tienes otra duda?</h3>
+            <p class="bento-desc">
+              Escríbenos por WhatsApp y te respondemos en minutos o te agendamos un recorrido por las instalaciones.
+            </p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:4px;">
+              <button type="button" class="btn btn-primary btn-sm" data-open-modal="Consulta rápida">Agendar visita</button>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/584246113273" target="_blank" rel="noopener">WhatsApp directo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-list reveal-up" id="faqList">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>¿Cuáles son nuestros métodos de pago?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Punto de venta, efectivo $ (dólar), Zelle y pago móvil. Recuerda que todos nuestros precios son a tasa BCV.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>¿Necesito experiencia previa?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>No. Empiezas por donde estés: el coach ajusta cada ejercicio a tu nivel, sin importar si es tu primer día en un gimnasio o llevas años entrenando.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Puedo cancelar cuando quiera?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Los planes son mensuales y sin permanencia forzada. Confirma condiciones específicas en recepción o por WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Tienen vestidores?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Sí, contamos con vestidores disponibles para todos nuestros miembros.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Qué pasa si tengo una lesión?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Avísale a tu coach antes de empezar. Adaptamos el ejercicio para que sigas entrenando sin agravarla.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>¿Las clases de boxeo requieren membresía?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>No necesariamente: si no tienes una membresía activa, puedes pagar el día ($3) más el personalizado de boxeo que tú elijas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. UBICACIÓN CON MAPA INTERACTIVO -->
+    <section class="section" id="ubicacion">
+      <div class="wrap">
+        <div class="reveal-up">
+          <span class="eyebrow">Ubicación y contacto</span>
+          <h2 class="display-h2">Te esperamos en <span class="accent">San Francisco</span></h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card reveal-up">
+            <div class="contact-rows">
+              <div class="contact-row">
+                <span class="contact-label">Dirección</span>
+                <span class="contact-val">Calle 161, Sector 10, San Francisco, Maracaibo 4004, Zulia, Venezuela</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Teléfono / WhatsApp</span>
+                <a class="contact-val" href="https://wa.me/584246113273" target="_blank" rel="noopener">+58 424-611-3273</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Instagram</span>
+                <a class="contact-val" href="https://www.instagram.com/zonafitnesssur/" target="_blank" rel="noopener">@zonafitnesssur</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Horarios</span>
+                <span class="contact-val">Lun–Vie 6:00 a.m. – 9:00 p.m. · Sáb 8:30 a.m. – 4:00 p.m.</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://wa.me/584246113273?text=Hola%2C%20quiero%20visitar%20Zona%20Fitness%20Sur" target="_blank" rel="noopener">
+                Escribir por WhatsApp ↗
+              </a>
+              <a class="btn btn-ghost" href="https://maps.app.goo.gl/npMbX6fWaDDEL9fPA" target="_blank" rel="noopener">
+                Cómo llegar
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame reveal-up">
+            <iframe
+              title="Ubicación de Zona Fitness Sur en San Francisco, Maracaibo"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Zona%20Fitness%20Sur%20San%20Francisco%20Maracaibo%20Zulia&t=&z=16&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <div class="map-badge">● Calle 161, Sector 10 · San Francisco</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a href="#inicio" class="brand" style="margin-bottom:16px;">
+            <img class="brand-logo" src="assets/media/logo-zfs.png" alt="Logo Zona Fitness Sur" style="height:40px;" />
+          </a>
+          <p class="lead" style="font-size:0.95rem;">
+            Gimnasio en San Francisco, Maracaibo. Pesas libres, funcional, boxeo y planes para toda la familia.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Sitio</div>
+          <ul class="footer-links">
+            <li><a href="#boxeo">Boxeo ZFS</a></li>
+            <li><a href="#entrenamientos">Entrenamientos</a></li>
+            <li><a href="#gimnasio">El gimnasio</a></li>
+            <li><a href="#planes">Planes</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Contacto</div>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/584246113273" target="_blank" rel="noopener">+58 424-611-3273</a></li>
+            <li><a href="https://www.instagram.com/zonafitnesssur/" target="_blank" rel="noopener">@zonafitnesssur</a></li>
+            <li><a href="https://zonacoffeesur.com/" target="_blank" rel="noopener">Zona Coffee ↗</a></li>
+            <li><a href="https://maps.app.goo.gl/npMbX6fWaDDEL9fPA" target="_blank" rel="noopener">Google Maps ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Zona Fitness Sur · RIF J-506573954</span>
+        <span>San Francisco, Maracaibo — Venezuela</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL AGENDAR VISITA / CLASE DE PRUEBA -->
+  <div class="modal-backdrop" id="visitModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="bento-kicker" id="modalKicker">Visita guiada</span>
+          <h3 class="bento-title" id="modalTitle" style="margin-top:4px; font-size:2rem;">Agenda tu visita</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      </div>
+
+      <form id="visitForm">
+        <div class="form-group">
+          <label class="form-label" for="visitorName">Tu nombre</label>
+          <input class="form-input" id="visitorName" type="text" placeholder="Ej. Carlos Pérez" required />
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">¿Qué te interesa más?</span>
+          <div class="chip-grid" id="goalChips">
+            <button type="button" class="choice-chip is-selected" data-val="Membresía mensual">Membresía mensual</button>
+            <button type="button" class="choice-chip" data-val="Entrenador Premium">Entrenador Premium</button>
+            <button type="button" class="choice-chip" data-val="Boxeo personalizado">Boxeo personalizado</button>
+            <button type="button" class="choice-chip" data-val="Conocer el gimnasio">Conocer el gimnasio</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="form-label">Horario preferido</span>
+          <div class="chip-grid" id="timeChips">
+            <button type="button" class="choice-chip is-selected" data-val="Mañana (6am - 11am)">Mañana (6am–11am)</button>
+            <button type="button" class="choice-chip" data-val="Mediodía (12pm - 3pm)">Mediodía (12pm–3pm)</button>
+            <button type="button" class="choice-chip" data-val="Tarde / Noche (4pm - 9pm)">Tarde/Noche (4pm–9pm)</button>
+            <button type="button" class="choice-chip" data-val="Sábado">Sábado</button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;">
+          Enviar solicitud por WhatsApp ↗
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Librerías de Motion (GSAP + ScrollTrigger + Lenis) & Pannellum 360 -->
+  <script src="https://cdn.jsdelivr.net/npm/pannellum@2.5.6/build/pannellum.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js?v=121" defer></script>
+</body>
+</html>
